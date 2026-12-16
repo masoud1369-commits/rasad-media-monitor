@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>رصد رسانه‌ها</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div>
+<div class="identity"><span class="mark" dir="ltr">R</span>رصد رسانه‌ها</div>
+<span class="brand" dir="ltr">RASAD  /  MEDIA MONITOR</span><span class="pill">دموی تعاملی</span>
+</div></header>
+<main>
+<div class="title row"><div><h1>چه موضوعی بیشتر دیده شد؟</h1><p>مقایسهٔ تعداد مطالب در دو هفتهٔ پیاپی</p></div>
+<div class="controls"><button id="all" aria-pressed="true">همه</button><button id="up">صعودی</button><button id="down">نزولی</button></div></div>
+<div class="grid workspace">
+<section class="panel"><div class="row"><h2>موضوعات خبری</h2><small>تغییر نسبت به هفتهٔ قبل</small></div><div id="list" class="grid"></div></section>
+<section class="panel detail"><div class="row"><h2 id="topic"></h2><span id="change" class="pill"></span></div>
+<div id="trend" class="row"></div><div class="row legend"><small>تعداد مطالب در هر روز</small><small id="summary"></small></div>
+<h3>نمونهٔ تیترهای مرتبط</h3><div id="stories"></div></section></div>
+<footer>مسعود معینی · پایش موضوعی · تمام داده‌ها و نام‌های نمونه ساختگی هستند.</footer>
+</main>
+</body>
+</html>
