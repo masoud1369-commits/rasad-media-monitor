@@ -2,7 +2,7 @@
 
 [فارسی](README.fa.md) · [Mobile screenshot](screens/mobile.png) · [Download demo](https://github.com/masoud1369-commits/rasad-media-monitor/archive/HEAD.zip) · [Portfolio](https://github.com/masoud1369-commits/project-portfolio)
 
-A rise in coverage only becomes useful when an analyst can see which topic moved, by how much, and which headlines explain it.
+In the demo, digital economy coverage went from 50 to 69 stories. Select the rising filter and inspect the seven daily counts behind that 38% change.
 
 ![Demo: rising and falling topics with a daily timeline and two related headlines](screens/desktop.png)
 
@@ -13,6 +13,8 @@ A rise in coverage only becomes useful when an analyst can see which topic moved
 I built a **Django and React** monitoring workflow that connects keyword matching and coverage across publishers to a trend view. Each point keeps its topic label, and analysts can narrow the results by direction, inspect the matching stories and export a filtered selection.
 
 I kept volume and change distinct. A topic with 75 mentions can be declining while another with only 32 is rising. The list bars encode current volume; the percentages compare equal periods.
+
+The [demo calculation](app.js) compares the seven-day sum with the previous total. The rising and falling filters use the sign of the change before rounding. A flat topic remains visible only in the full list.
 
 ### Project architecture
 
