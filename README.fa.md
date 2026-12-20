@@ -1,6 +1,6 @@
 # رصد | از تغییر روند تا تیتر خبر
 
-[English](README.md) · [نمای موبایل](screens/mobile.png) · [دانلود دمو](https://github.com/masoud1369-commits/rasad-media-monitor/archive/HEAD.zip) · [سایر نمونه‌کارها](https://github.com/masoud1369-commits/project-portfolio/blob/HEAD/README.fa.md)
+**[دموی زنده](https://masoud1369-commits.github.io/rasad-media-monitor/)** · [English](README.md) · [نمای موبایل](screens/mobile.png) · [دانلود دمو](https://github.com/masoud1369-commits/rasad-media-monitor/archive/HEAD.zip) · [سایر نمونه‌کارها](https://github.com/masoud1369-commits/project-portfolio/blob/HEAD/README.fa.md)
 
 در دادهٔ نمونه، خبرهای اقتصاد دیجیتال از ۵۰ به ۶۹ رسیده‌اند. فیلتر «صعودی» را بزنید و هفت عدد روزانه‌ای را که رشد ۳۸ درصدی از آن‌ها آمده بررسی کنید.
 
