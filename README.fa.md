@@ -2,6 +2,10 @@
 
 **[دموی زنده](https://masoud1369-commits.github.io/rasad-media-monitor/)** · [English](README.md) · [نمای موبایل](screens/mobile.png) · [دانلود دمو](https://github.com/masoud1369-commits/rasad-media-monitor/archive/HEAD.zip) · [سایر نمونه‌کارها](https://github.com/masoud1369-commits/project-portfolio/blob/HEAD/README.fa.md)
 
+**Python · Streamlit · AI Trainer** · [Relevance review in Streamlit](review/app.py)
+
+هشت تیتر ساختگی را برچسب بزنید، اختلاف نظر خودتان با پیش‌بینی اولیه را ببینید و زوج‌های پرسش و سند را به‌صورت JSONL بگیرید. دقت و بازخوانی فقط با تیترهای بازبینی‌شده محاسبه می‌شوند.
+
 در دادهٔ نمونه، خبرهای اقتصاد دیجیتال از ۵۰ به ۶۹ رسیده‌اند. فیلتر «صعودی» را بزنید و هفت عدد روزانه‌ای را که رشد ۳۸ درصدی از آن‌ها آمده بررسی کنید.
 
 ![رصد | از تغییر روند تا تیتر خبر](screens/desktop.png)
@@ -36,3 +40,12 @@ flowchart LR
 در [app.js](app.js) آمار هفت روز جمع و با هفتهٔ پیش مقایسه می‌شود. مقدار پایهٔ مثال‌ها مثبت است. دو تیتر ساختگی برای هر موضوع وجود دارد و نیازی به اتصال به خبرگزاری نیست.
 
 [کد مرورگر](app.js) · [شیوه‌نامه](style.css) · [مسعود معینی](https://github.com/masoud1369-commits)
+
+## اجرای نمونهٔ مستقل
+
+با پایتون ۳٫۱۲ سه تیتر اول انرژی خورشیدی را به‌ترتیب مرتبط، نامرتبط و مرتبط ثبت کنید. هر دو شاخص ۵۰٪ می‌شوند. پیش‌بینی اولیه ثابت است و خروجی برای ارزیابی انسانی آماده می‌شود.
+
+```sh
+python -m pip install -r review/requirements.txt
+python -m streamlit run review/app.py
+```
